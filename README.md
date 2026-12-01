@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flux-Frontiers/turtlend/main/assets/turtlend_banner.png" alt="turtlend" width="720"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Flux-Frontiers/turtlend/main/assets/turtlend_banner.png">
+    <img src="https://raw.githubusercontent.com/Flux-Frontiers/turtlend/main/assets/turtlend_banner_paper.png" alt="turtlend" width="720"/>
+  </picture>
 </p>
 
 # turtlend
